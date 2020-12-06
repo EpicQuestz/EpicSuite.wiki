@@ -23,11 +23,12 @@ tablist:
 ```
 
 ### Groups
+Groups are used to organize players in the tablist according to their server rank. Players also share the same colors as their groups.
 
 ```
 groups:
   creator:
-    priority: 1
+    priority: 1 # Lower value means higher in tablist
     color: DARK_RED
   admin:
     priority: 2
@@ -38,6 +39,7 @@ groups:
 ```
 
 ### Auto Broadcaster
+Automatically broadcast messages every x minutes.
 
 ```
 autobroadcast:
