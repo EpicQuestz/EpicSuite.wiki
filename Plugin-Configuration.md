@@ -1,0 +1,55 @@
+# Plugin Configuration
+EpicSuite has various configuration options available in the `config.yml`. 
+
+### Resourcepacks
+
+```
+resourcepacks:
+  legacy:
+    url: "https://downloads.epicquestz.com/files/ResourcePacks/EQPack_3.0.zip" # URL of the resource pack to download when using /rp
+    hash: "90E81B922E60EEB82844CF1568C468F1847954DB" # Resource pack file hash to verify that the downloaded file is the correct one
+  rohan:
+    url: "https://downloads.epicquestz.com/files/ResourcePacks/Rohan/EQPack_Rohan-0.3.zip"
+    hash: "f2cedb5a55239973b91ba26f4d1cd5025c23abf1"
+```
+
+### Tablist
+
+```
+tablist:
+  header: "\n §2Epic§4Questz\n§7Welcome to the server {player}.\n" # Header of the tablist
+  footer: "\n   §7Visit our website at www.epicquestz.com   \n " # Footer of the tablist
+```
+
+### Groups
+
+```
+groups:
+  creator:
+    priority: 1
+    color: DARK_RED
+  admin:
+    priority: 2
+    color: GOLD
+  default:
+    priority: 3
+    color: GRAY
+```
+
+### Auto Broadcaster
+
+```
+autobroadcast:
+  delay: 8
+  messages:
+    - 'This message will be broadcasted every <delay> minutes'
+    - 'Consider voting for our server to help us get new players! Use &b/vote'
+```
+
+### Voting
+
+```
+votelinks:
+  - "https://www.planetminecraft.com/server/epicquestz/vote/"
+  - "https://minecraft-mp.com/server/270218/vote/"```
+```
