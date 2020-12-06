@@ -1,5 +1,6 @@
 # Plugin Configuration
-EpicSuite has various configuration options available in the `config.yml`. 
+EpicSuite has various configuration options available in the `config.yml`.
+Examples of how to configure the plugin are showcased here.
 
 ### Resourcepacks
 
