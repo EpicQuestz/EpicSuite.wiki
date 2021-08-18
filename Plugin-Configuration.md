@@ -56,3 +56,22 @@ votelinks:
   - "https://www.planetminecraft.com/server/epicquestz/vote/"
   - "https://minecraft-mp.com/server/270218/vote/"```
 ```
+
+### Rank Perks
+List which perks apply to which donation ranks.
+
+```
+perks:
+  Iron:
+    - "Receive in-game 'emote' commands"
+    - "[Donor] tag on discord"
+  Gold:
+    - "Access to custom join & leave messages"
+  Emerald:
+    - "Access to the /tptoggle command to prevent other users from teleporting to you"
+  Diamond:
+    - "Access to the via Discord bridged server chat"
+  Obsidian:
+    - "Special mention on Website & Discord"
+    - "Ability to change your nickname"
+```
