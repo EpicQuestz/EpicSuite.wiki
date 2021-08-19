@@ -63,15 +63,25 @@ List which perks apply to which donation ranks.
 ```
 perks:
   Iron:
-    - "Receive in-game 'emote' commands"
-    - "[Donor] tag on discord"
+    pricing: "10€"
+    perks:
+      - "Receive in-game 'emote' commands"
+      - "[Donor] tag on discord"
   Gold:
-    - "Access to custom join & leave messages"
+    pricing: "25€"
+    perks:
+      - "Access to custom join & leave messages"
   Emerald:
-    - "Access to the /tptoggle command to prevent other users from teleporting to you"
+    pricing: "40€"
+    perks:
+      - "Access to the /tptoggle command to prevent other users from teleporting to you"
   Diamond:
-    - "Access to the via Discord bridged server chat"
+    pricing: "55€"
+    perks:
+      - "Access to the via Discord bridged server chat"
   Obsidian:
-    - "Special mention on Website & Discord"
-    - "Ability to change your nickname"
+    pricing: "70€+"
+    perks:
+      - "Special mention on Website & Discord"
+      - "Ability to change your nickname"
 ```
