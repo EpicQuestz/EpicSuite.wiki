@@ -57,6 +57,12 @@ votelinks:
   - "https://minecraft-mp.com/server/270218/vote/"```
 ```
 
+### Donating
+
+```
+donationurl: "https://ko-fi.com/epicquestz"
+```
+
 ### Rank Perks
 List which perks apply to which donation ranks.
 
