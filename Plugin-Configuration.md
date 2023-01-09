@@ -14,6 +14,14 @@ resourcepacks:
     hash: "f2cedb5a55239973b91ba26f4d1cd5025c23abf1"
 ```
 
+### Pack update
+
+```
+packupdate:
+  enabled: true # Allow console to automatically update resource packs
+  baseurl: "https://downloads.epicquestz.com/files/ResourcePacks/autouploaded" # Base URL of the resource pack directory
+```
+
 ### Tablist
 
 ```
