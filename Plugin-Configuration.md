@@ -15,6 +15,7 @@ resourcepacks:
 ```
 
 ### Pack update
+EpicQuestz has an automated pipeline that builds and deploys our resource packs.
 
 ```
 packupdate:
@@ -46,7 +47,7 @@ groups:
     color: GRAY
 ```
 
-### Auto Broadcaster
+### Auto broadcaster
 Automatically broadcast messages every x minutes.
 
 ```
@@ -71,7 +72,7 @@ votelinks:
 donationurl: "https://ko-fi.com/epicquestz"
 ```
 
-### Rank Perks
+### Rank perks
 List which perks apply to which donation ranks.
 
 ```
