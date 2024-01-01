@@ -9,6 +9,8 @@ General commands used by players.
 * /ping `[player]`
 * /resourcepack `<resource pack>`
 * /vote
+* /donate
+* /apply
 
 ### Donator commands
 Commands unlocked by donating to the server.
