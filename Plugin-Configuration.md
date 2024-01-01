@@ -72,6 +72,12 @@ votelinks:
 donationurl: "https://ko-fi.com/epicquestz"
 ```
 
+### Applying
+
+```
+applyurl: "https://forums.epicquestz.com/t/-/179"
+```
+
 ### Rank perks
 List which perks apply to which donation ranks.
 
